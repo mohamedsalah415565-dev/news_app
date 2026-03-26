@@ -3,11 +3,11 @@ import 'package:news_app/utils/apptheme.dart';
 import 'package:news_app/home/home_screen.dart';
 
 void main() {
-  runApp(const NewsApp());
+  runApp(const MyApp());
 }
 
-class NewsApp extends StatelessWidget {
-  const NewsApp({super.key});
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
