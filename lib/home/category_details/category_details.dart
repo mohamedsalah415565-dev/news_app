@@ -22,7 +22,7 @@ class _CategoryDetailsState extends State<CategoryDetails> {
           //to do: loading
           return MainLoadingWidget();
         } else if (snapshot.hasError) {
-          MainErrorWidget(
+          return MainErrorWidget(
             errorMessage: 'Something went wrong',
             onPressed: () {
               ApiManager.getResources();

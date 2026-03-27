@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:news_app/home/category_details/source/source_tab.dart';
+import 'package:news_app/home/news/news_widget.dart';
 import 'package:news_app/model/source_response.dart';
 import 'package:news_app/utils/apptheme.dart';
 
@@ -37,6 +38,7 @@ class _SourceWidgetState extends State<SourceWidget> {
               );
             }).toList(),
           ),
+          Expanded(child: NewsWidget(source: widget.sourceList[selectedIndex])),
         ],
       ),
     );

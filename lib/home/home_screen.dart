@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:news_app/home/category_details/category_details.dart';
+import 'package:news_app/home/category_fragment/caregory_fragment.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -15,7 +15,7 @@ class _HomeScreenState extends State<HomeScreen> {
     TextTheme textTheme = Theme.of(context).textTheme;
     return Scaffold(
       appBar: AppBar(title: Text('Home', style: textTheme.headlineLarge)),
-      body: CategoryDetails(),
+      body: CaregoryFragment(),
     );
   }
 }
